@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#f7fbff" />
+  <rect x="150" y="190" width="500" height="420" rx="40" fill="#ffffff" stroke="#e5e7eb" stroke-width="6" />
+  <text x="400" y="340" font-family="Inter, sans-serif" font-size="30" text-anchor="middle" fill="#1b6ef3">Vitamin Pack</text>
+  <text x="400" y="400" font-family="Inter, sans-serif" font-size="18" text-anchor="middle" fill="#6b7280">Daily Support</text>
+</svg>
